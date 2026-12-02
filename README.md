@@ -1,6 +1,6 @@
 # 📊 Superstore Executive BI Dashboard
 
-An interactive executive dashboard built with **Streamlit** and **Plotly**.
+An interactive executive dashboard built with **Streamlit** and **Plotly** to analyze sales performance, profitability, and business trends.
 
 🔗 **Live App:** https://superstore-bi-dashboard-9bjg8vaud7isrejrnpulw.streamlit.app/
 
